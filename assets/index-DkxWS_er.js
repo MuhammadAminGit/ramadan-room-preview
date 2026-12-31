@@ -29,38 +29,38 @@
     fetch(e.href, n);
   }
 })();
-var e = `assets/door-day.l-c5GrMmK8.avif?v=7`,
-  t = `assets/door-day.m-DYV4oVcy.avif?v=7`,
-  n = `assets/door-day.s-BzTRk9IX.avif?v=7`,
-  r = `assets/door-day.s-BThJcR50.webp?v=7`,
-  i = `assets/door-night.l-B29JVIPC.avif?v=7`,
-  a = `assets/door-night.m-BjgLI9-y.avif?v=7`,
-  o = `assets/door-night.s-wYIFs-SL.avif?v=7`,
-  s = `assets/door-night.s-CoZBSli3.webp?v=7`,
-  c = `assets/room-dawn.l-C2UMQud7.avif?v=7`,
-  l = `assets/room-dawn.m-Dw-3OWpF.avif?v=7`,
-  u = `assets/room-dawn.s-DlkE2fis.avif?v=7`,
-  d = `assets/room-dawn.s-DgS9nZKM.webp?v=7`,
-  f = `assets/room-day.l-BwFPD907.avif?v=7`,
-  p = `assets/room-day.m-B4FMX_0I.avif?v=7`,
-  m = `assets/room-day.s-yn93QhVs.avif?v=7`,
-  h = `assets/room-day.s-BzxG8e-N.webp?v=7`,
-  g = `assets/room-night.l-Q9rvYIYm.avif?v=7`,
-  _ = `assets/room-night.m-CmG74NDq.avif?v=7`,
-  v = `assets/room-night.s-Bi900tJW.avif?v=7`,
-  y = `assets/room-night.s-DFkq-n5j.webp?v=7`,
-  b = `assets/room-sunset.l-mgTEcpSl.avif?v=7`,
-  x = `assets/room-sunset.m-nVoacSEl.avif?v=7`,
-  ee = `assets/room-sunset.s-d5tOtPQ5.avif?v=7`,
-  S = `assets/room-sunset.s-DbEC0Dd0.webp?v=7`,
+var e = `assets/door-day.l-c5GrMmK8.avif?v=8`,
+  t = `assets/door-day.m-DYV4oVcy.avif?v=8`,
+  n = `assets/door-day.s-BzTRk9IX.avif?v=8`,
+  r = `assets/door-day.s-BThJcR50.webp?v=8`,
+  i = `assets/door-night.l-B29JVIPC.avif?v=8`,
+  a = `assets/door-night.m-BjgLI9-y.avif?v=8`,
+  o = `assets/door-night.s-wYIFs-SL.avif?v=8`,
+  s = `assets/door-night.s-CoZBSli3.webp?v=8`,
+  c = `assets/room-dawn.l-C2UMQud7.avif?v=8`,
+  l = `assets/room-dawn.m-Dw-3OWpF.avif?v=8`,
+  u = `assets/room-dawn.s-DlkE2fis.avif?v=8`,
+  d = `assets/room-dawn.s-DgS9nZKM.webp?v=8`,
+  f = `assets/room-day.l-BwFPD907.avif?v=8`,
+  p = `assets/room-day.m-B4FMX_0I.avif?v=8`,
+  m = `assets/room-day.s-yn93QhVs.avif?v=8`,
+  h = `assets/room-day.s-BzxG8e-N.webp?v=8`,
+  g = `assets/room-night.l-Q9rvYIYm.avif?v=8`,
+  _ = `assets/room-night.m-CmG74NDq.avif?v=8`,
+  v = `assets/room-night.s-Bi900tJW.avif?v=8`,
+  y = `assets/room-night.s-DFkq-n5j.webp?v=8`,
+  b = `assets/room-sunset.l-mgTEcpSl.avif?v=8`,
+  x = `assets/room-sunset.m-nVoacSEl.avif?v=8`,
+  ee = `assets/room-sunset.s-d5tOtPQ5.avif?v=8`,
+  S = `assets/room-sunset.s-DbEC0Dd0.webp?v=8`,
   C = `assets/sky-GBZyFg4C.webp`,
   w = {
     "door-day": `data:image/webp;base64,UklGRrABAABXRUJQVlA4IKQBAAAwCQCdASooABcAPrVQoUwnJKMiKqgA4BaJYgC1G45+KEC+KLAxp9oMsDis8DLBEkm9TK53Z92A/5skap0vFkRRHKSNb2uEVOaI1QPITgsrO4sAAP68SwtdPsJccMuc00RdBN0F3MzQ7yMUN6t6+eGKeqx+Hp2tfbx35/BfM3b/PDduZyHf6DfEWSEbanRb2iPbGGGewO2Bik4+VyyvrD4CMfqKFlWuVsi4XhojvcXxxIbrOsD2qVvk+H3BZcrWnO0taYcIOJ4v5384g/idg5kArLrhl44J1ChbSpu3pQjAUiU9tqKrRWvvlLBI587g0suSx9kcVblmyp7hKpFHxvn6JK256tmJFYgVgQMXJTKvt8nzVHTsyqZgpdCnK4F1tPstMoLZK7LRUqIi9kB26EYmvRGTpZjxdlZzdqLdZ1eYnlBdx04wPwVZkwGN5EiTAG0NK+ZxXVw945O20R6J4mvcDwzpH1CfLUNWkIXp2kIeXidJdA2Om7BNKA+MV4ff7serRSwuRNp2qDsMjWkHnSkq7d4m4l+JI3KAKADCQMRxD4u0AAA=`,
     "door-night": `data:image/webp;base64,UklGRrIBAABXRUJQVlA4IKYBAAAQCQCdASooABcAPrVMnkunJCKhqqoA4BaJaACdMoR+MTFrV56Q8QZbLADSms+CG9aQjHuCPTVzN91U6KVNte0RpbZfXao+GuHl/z6ldkuENwAA/uXldprkCG/g3Ee/WpILKKts6jCCGrLzF7hY1ufkS9UrM+CiUm7lNpUl1AFUgzQzZGX/XlZo5b1HI3UXlChQLm4wOoAjo2a6EmIkTdcT0woMhU8ffEwbYh5gEfM10GHZKsIFcfnZk61zzxLVUIICsOCt8HlBFgVSFAwFS7MuEsOZxsEWGfkjOz/S9M34ouv0J6F/ZpxhHQU5sRnWB9jys9/1sTsk5I67A7c5nbjw8y7Lg1ddrlHh+Rqhl61e9mL9sWpX1wkeXQFzeCOkfIgT3DybXlPpW02mOXma9b1oVRaDgzYxCCM9Y132ChdY3qMaiCF5oWPxPA9pSRjwnSAUelVPNuA+v1XQPtpBwT4b3sma/qD/nB0oF1Z/fyv+S6F82LWpfmuyu5bV1mbcB/qjCvpnJ0jNIxdEzAexsi0wSBjFLcJH3kSFIrahDV7kHnDHNFoYAA==`,
-    "room-day": `data:image/webp;base64,UklGRsIBAABXRUJQVlA4ILYBAADwBwCdASooABcAPrVQnkunJKKhqqoA4BaJZgC7MwAAmKa3keAGlcZ3DqBzakxbly8GJMrxfB/dXkC3hLzqD0X2xQ+G16lZJKAA/kBAq324ElhGj+HzzkpJw9bBgtOSOHL67I0ZYzXW2RUfKRqhfwBMokNgETDDFkhRcHr5ZEI74op2wZdzGPzTxgF6jmr+k3fgclyud1G+W4UbuIB+ZygmadddfEUO1J49/MfrA78e/XygEziYGN5QLlUbySYQqlCjDuhh3ycy1+5c5odBL7+cPeLJ5k8m0OMgozUF/GAXmPG2dLQsxlV7qs7S9FYQGYLfPD/9ObVU2Qm2ITScH2seOAMpjTTvPWh+sIxmadiCMOv9hhjv4FWWudPJPvexX2m2eKkgNy2HjnfPptlZX5JsaRzdCIXFmUttZ8y1el01N7E6zNq2kgyfalW5RqN/mbWAOCh+XOsa9zDEO+axLfulirS4XMLAyJY17J7jLVSayHvTYyv0GfYQhCGfPXU1mEDEnMbaceFOi0/PUnBTqu08bF/tgiRUgioWZJZEF6gRjRCYvCasp7UlXwOtDA7ywaEpXvAAAAA=`,
-    "room-dawn": `data:image/webp;base64,UklGRlYBAABXRUJQVlA4IEoBAADwBwCdASooABcAPrVKn0qnJCKhsBqoAOAWiWYAnTKEg9KwhuySvETmV3NO/WdZ90SUbkbnEPN8ELBUmgLx1envo85s7UWLJwAA/u9bK90Gz3ksWuAaLJj5UC55uZi68z4857jKpbDyFhpdZFXxTAZp1r70FU5cOJ6VfP34mjhfT/EBne9uCHriBB9P1pkW0ooIfSIvqyGLfai7u8mT4MKRiDnvq+rtthDy3WNzxMgs4sMtViEdqD7vCC8MvbDQEcNJrEdILRdJsq7M3e2pjpRbK8Wca69MrmL54wOjH5pJ2njFGhDghzm1gPDRVCj0pbO42T0vaftedtrCu3N59Eg59MMMb51xtuHE2atAxW3hf9Q1dSlVrl9oanGa/tx4QPjUPwvl2h+k3mAK12BFXLxCyHWXfAQUtzuGePaVG5QJxjLYmaEQHFy1AAA=`,
-    "room-sunset": `data:image/webp;base64,UklGRrwBAABXRUJQVlA4ILABAACwCACdASooABcAPrVQoEwnJKMiKqgA4BaJQBaje+lUCBfIlm42E2dA2bkyh/UDwjf0faX2D+LtjAug1IUhIPrHhvpuOff/ROpjaVpPd4AA/jwDRq5Vu2Ak4qvtI7noYa40LX35f7Cu1TAt1ixt/tWKCPuQFwVISh1GeKMVu06t6l1yiCdBpOA9oRrvJh3Rm1+uWlliZl+Abj5rw3/BvfKIIlzy7YsmJazJuJhV2hpCWCVa73BnJHqG3dNO+M5zOqV8s7zqnZIVcTX/luHe3sw6xshoqZqpUKW3NzlNt0p6yBsPSpM5Kg+2+kDGeAndZP5dYAUe18VTWNZrXy2s/hJIbNR1mMYVXPa2HEQN1bMAAAsj6Fmuu59DwcmfGaDqTEfL9xKJSd9Hnv7oTugg72a0SfruDDCQHejxvPR7wPe3fZD3Nt4njiqdgsJ67BpTwXQC3X/DeY/warAh+G2aznuEwb1Tz5v99OTszrwE7aCXdiY1xYdl1M+ncDtLF++e/fJxQBBP2J7aCicfojJ0yUUkajBuska30wgzCMyh7rdjDKzG0jpPPpztmKJQBlAAAAA=`,
-    "room-night": `data:image/webp;base64,UklGRiQBAABXRUJQVlA4IBgBAAAQBwCdASooABcAPqlGmkmmJCIhMA1QwBUJZACdM1DKmrcOSccgNt9LE7/iC/NPeBKNrguOy2hDq56VfSkJHvZagAD+9dVCcZfxVi9TJyFGIBnXcmsdcnWdmLxKBCWGGkwrfe72SFmErDb/RMcQBppG0coz4NXlEZXKm71yqGmAwmJndAGP95rNmSR2ywrtxNhswzJUW1Q05EUd+aHE0GOCJQ/Z42L1RYqSyz6wFoi1AR5+pMuV4CUVrTx+/Z3wKR8OMLFyniW8FurTBW8ht0aXYjpAnePqHedZSB/Qn9+XECVEEDBAB5e1ifx9+5ussq2vRx3i8bIRTPQSr50W3wJivtuU15AUFwljd9Po7sWDqUmzPgi5QQAA`,
+    "room-day": `data:image/webp;base64,UklGRsIBAABXRUJQVlA4ILYBAAAQCACdASooABcAPrVQnUunJKKhqqoA4BaJZgC7MwAAmKbzrSufADSxM8h1A5tSYty5eDEmWhRJv+uhhiFncBeasdc/0OrU0VMkAP5AQKu9f4XlifyNiE98aCjfZ8pon8+IpAo+MovC/XLacUZqt2byzZvLVJ+BOyovf7GSEOXBmSR/OgE5jT2CNCQviEuvLCyflPRm9L2pjXYSla0BbmdrUaANwjrUo1C4x6zeleMYrkt5QCZxMEjMlhlUZXoscBRYSScpcObk/hPZzR8MWemNrAo5nZ574wrrXw7brasaWlQrk8nkZeejs5+KXeifaBfHJU2LA++QCUeOU6KPHh0pCNXAPSA1+N2TKCLyCoe2W9j/UtX4FeWudLxSg8jOxBQGDCOgvVMrsY5Z7ptlZX5MYdYzCqndCN0gV/tHKWy3DTvfaZw3GiF779PuXb6RcM4yNr9pKDFutX1CSCfXRHrDGFrcC5hYGRLGu6Se95MvqENra659F8P1+lZNNuw5F+pTQylpyYViAv67vCbGO+w2HinC28+99sGYSDJBYXJhG4wg0oYtt0eTM/zbNLvNY4w1QAAAAAA=`,
+    "room-dawn": `data:image/webp;base64,UklGRlABAABXRUJQVlA4IEQBAACQBwCdASooABcAPrVKn0qnJCKhsBqoAOAWiWQAnTKEhgKwhu0ivETmV3NO/WdZ90SUbkbnCNW3GIR3cT/X5LLlwCFbPZgA/u9bK90Gz3ksYad6LJj55SrHWTd1KkXPp7jKpbJ3osQHJI0Nkj9cn0kfjojEVCu7+HZxfGfZwai30agSlnOI4uTXuYH3BlVBM4Z2WK76i5EyYAQF2XYsQc3Vfcft5T10f2HGRp/HxijlUp+UFku1PCul84NNf3oW89Ac7CfyCidteLyo09rP8fY+qDFnPm9946TnNzwGoQ5iaJvhXPyOEtxkPpLZ3Gyel7T9tIRvdyFV+5RxLVsi2mbFAGM0UCky+eWD4L3rmKtB5tumB8B6gSb+hDb+RLrht1+TshgU7yO44X3EncUS0JgP9oPZBJLxNq0hOnPRqfdy1iFBeAA=`,
+    "room-sunset": `data:image/webp;base64,UklGRrwBAABXRUJQVlA4ILABAACQCACdASooABcAPrVQoEwnJKMiKqgA4BaJQBajbha8zRs1Es3Gu2yoHbcgUP6geEb+j7S+wfxdsYFxg0ydDtNwOddFW0GtGMLBs9RwAAD+O/jOsFW7Xllqq84y8EUhnkQsyFYiftHIYOfxd4/+c3hMSNhNgEzVkYXd9PlvqZlRaAzBgA2L6leMQSZ2ExUmP65quHVbwAwe/5rxXWx1NMErwpVUDMZ9umGFZRDTHrV6RwrW4C//pY4y+T3pbpHDm/X5Fl5C2ZOViKSi1ZntwZOyfG6WTADYU04ZqM0PTMkKA+0z5/OSoPdwLQL3QI6NdGeMmUBnRbvDtoa+IyGwoJJH+TWdPw+o7T22d1hju8CzkT/AoybzYaMuG8pXTnc5WXjnjoCkuW/p9/dCd0EHazWiT9dwGgSA70eN5yfeB7277IUxtvE8cVUAFhNXYLJ+CfgFi5+vOGzbmcnSiJZxtJH1VSYeaXX5/AoLfKEncoom6lKnJDKglLFzIDKUpDF/+drE8QtOJP76lKezwoaPZTB6xycYufcRPm83sR2p7cAqZIvrSN+xenMPSnjYFQeAAAA=`,
+    "room-night": `data:image/webp;base64,UklGRiABAABXRUJQVlA4IBQBAAAQBwCdASooABcAPqlGmkmmJCIhMA1QwBUJZACdM1DKmrcOScclNt9LE7/iC/NPeBKNrguOy2hDq56VfSkJHvZagAD+9dVCcZfxVjv6vy3YyWLbXqaee2wDBkqVgwLy0YzYB/zEw8qXYYvOEce4WlRf8oVSc82ZyAMKm71yqGmAwmJnd9wxikR+wSAjSDaYKe1SZY9jYYertaeqsVP2ofoQrZWYgp/0Mbp8X7UeKROBc8HEs6FT9jRBxUHezKXb2XpW+83MZ4rweDKbqN2AoxhzB3/YVEZ3FUDrt0m0VPyfadl6fZN/q/8ntRUi4C7kE9k+WEQaouNJ+62Y/wO3dH1d8guYksoBNaMeUJ82ieAIYgpUEAA=`,
   },
   te = Object.assign({
     "./shots/door-day.l.avif": e,
@@ -3163,14 +3163,14 @@ function ur(e) {
 }
 /* close-ups: tapping an object takes one step closer, to its own picture */
 var CU=(()=>{
-  var W=1672,H=941,PINS={hall:[855.9,480.3],masjid:[803.5,407.4],ground:[766.6,511.9]},DEF={window:["A",.25,.02,.76,.92],mat:["B",.25,.6,.75,.98],podcast:["C",.18,.1,.82,.9],calendar:["D",.3,.02,.6,.97],table:["E",.3,.28,.78,.98],moment:["F",.37,.17,.59,.71],scope:["G",.36,.1,.66,.95],map:["H",.37,.2,.6,.74],journal:["I",.3,.5,.64,.92]},
+  var W=1672,H=941,PINS={hall:[852.2,482.9],masjid:[799.5,413.3],ground:[762.4,512.8]},DEF={window:["A",.25,.02,.76,.92],mat:["B",.25,.6,.75,.98],podcast:["C",.18,.1,.82,.9],calendar:["D",.3,.02,.6,.97],table:["E",.3,.28,.78,.98],moment:["F",.37,.17,.59,.71],scope:["G",.36,.1,.66,.95],map:["H",.383,.2285,.572,.714],journal:["I",.3,.5,.64,.92]},
   L=["day","dawn","sunset","night"],P=[[521,195],[981,240],[980.5,858],[521,877]],still=matchMedia("(prefers-reduced-motion: reduce)").matches,
   root=document.createElement("div"),lay={},cur=null,want=[0,0,1,0],tier=null,pg=null,pv=null;
   root.id="cu";document.getElementById("stage").after(root);
   var st=document.createElement("style");st.textContent="#cu{position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}#cu .cl{position:absolute;left:0;top:0;width:1672px;height:941px;transform-origin:0 0;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s .45s}#cu .cl.on{opacity:1;visibility:visible;transition:opacity .75s ease .3s,visibility 0s}#cu .in{position:absolute;inset:0;transform:scale(.9);transition:transform 1.5s cubic-bezier(.2,.75,.2,1) .1s}#cu .on .in{transform:none}#cu img{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity 1.2s}.mpin{position:absolute;z-index:9;width:44px;height:44px;margin:-41px 0 0 -22px;padding:0;border:0;background:none;color:#962b35;transform:scale(var(--k));transform-origin:50% 41px;pointer-events:none}#cu .on .mpin{pointer-events:auto;cursor:pointer}.mpin svg{position:absolute;left:4px;top:3px;width:36px;height:36px;overflow:visible;filter:drop-shadow(0 3px 3px #0006);transition:transform .25s;transform-origin:50% 100%}.mpin path{fill:currentColor;stroke:#f6efe6;stroke-width:1.3}.mpin circle{fill:#f6efe6}.ph .mpin svg{transform:scale(.8)}.mpin:hover svg,#cu .mpin.on svg{transform:scale(1.3)}.mpin.dim svg{opacity:.62}.mpin:focus-visible{outline:2px solid #fff;border-radius:10px}.mpin.live:before{content:'';position:absolute;left:12px;top:31px;width:20px;height:20px;border-radius:50%;border:2px solid #962b35;animation:2.2s ease-out infinite ring}.mpin span{position:absolute;left:50%;top:46px;transform:translateX(-50%);white-space:nowrap;padding:.2rem .65rem;border-radius:99px;font-size:.78rem;font-weight:600;color:#292827;opacity:0;pointer-events:none;transition:opacity .2s}.mpin span i{color:#962b35;font-style:normal;font-weight:700;margin-left:.35rem}.mpin:hover,.mpin.on{z-index:11}.mpin:hover span,.mpin.on span{opacity:1}#cu canvas{position:absolute;left:0;top:0;transform-origin:0 0;mix-blend-mode:multiply}"+(still?"#cu .cl,#cu .cl.on,#cu .in{transition:none!important}":"");document.head.appendChild(st);
   function lit(l){var on=want.map((w,i)=>w>.02?i:-1).filter(i=>i>=0),first=!0,jobs=[];if(!on.length)on=[2];
     L.forEach((n,i)=>{var m=l.im[i],u=on.includes(i);if(u&&!m){m=l.im[i]=new Image();m.alt="";m.style.zIndex=i;l.pic.appendChild(m);m.job=load(m,l.id,n).then(()=>{m.ok=!0;show(l)})}if(u)jobs.push(m.job)});show(l);return Promise.all(jobs)}
-  function load(m,id,n){var b="assets/cu-"+DEF[id][0]+"-"+n,t=tier==="l"?".l.avif":".m.avif";return new Promise(r=>{var step=0;m.onload=()=>(m.decode?m.decode().catch(()=>{}):Promise.resolve()).then(r);m.onerror=()=>{step++===0?m.src=b+".s.webp?v=7":0};m.src=b+t+"?v=7"})}
+  function load(m,id,n){var b="assets/cu-"+DEF[id][0]+"-"+n,t=tier==="l"?".l.avif":".m.avif";return new Promise(r=>{var step=0;m.onload=()=>(m.decode?m.decode().catch(()=>{}):Promise.resolve()).then(r);m.onerror=()=>{step++===0?m.src=b+".s.webp?v=8":0};m.src=b+t+"?v=8"})}
   function show(l){var on=want.map((w,i)=>w>.02?i:-1).filter(i=>i>=0),lo=on.length?on[0]:2;l.im.forEach((m,i)=>{if(!m||!m.ok)return;var o=i===lo?1:on.includes(i)?want[i]:0;if(o===0&&!on.every(k=>l.im[k]&&l.im[k].ok))return;m.style.opacity=o})}
   function get(id){var l=lay[id];if(!l){var e=document.createElement("div");e.className="cl";var a=document.createElement("div");a.className="in";var p=document.createElement("div");p.style.cssText="position:absolute;inset:0;isolation:isolate";a.appendChild(p);e.appendChild(a);root.appendChild(e);l=lay[id]={id,e,a,pic:p,im:[]};if(id==="calendar")page();if(id==="map")pinsIn(l)}return l}
   function pinsIn(l){l.pins={};for(var k in PINS){var b=document.createElement("button");b.className="mpin";b.dataset.act="venue";b.dataset.v=k;b.style.left=PINS[k][0]+"px";b.style.top=PINS[k][1]+"px";b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22.500s-7.500-7-7.500-12.600a7.500 7.500 0 0 1 15 0c0 5.600-7.500 12.600-7.500 12.600z"/><circle cx="12" cy="9.800" r="2.800"/></svg><span class="glass"></span>';l.pins[k]=b;l.pic.appendChild(b)}pv&&api.pins(pv)}
@@ -3178,7 +3178,7 @@ var CU=(()=>{
   function place(l,r,ph){var d=DEF[l.id],vw=innerWidth,vh=ph?r.b+44:innerHeight,bw=(d[3]-d[1])*W,bh=(d[4]-d[2])*H,cx=(d[1]+d[3])/2*W,cy=(d[2]+d[4])/2*H,fx=(r.l+r.r)/2,fy=(r.t+r.b)/2,
       cov=Math.max(vw/W,vh/H),s=cov*(ph?1:1.02),fit=Math.min((r.r-r.l)/bw,(r.b-r.t)/bh);
     s=Math.max(s,Math.min(cov*(l.id==="map"?ph?1.75:1.35:1.17),fit,Math.max(fx/cx,(vw-fx)/(W-cx))));
-    if(ph&&l.id==="map"){s=Math.max(cov,Math.min((r.b-16)/437,(vw*.62)/292));fx=vw*.03+146*s;cx=795;fy=62+(r.b-16)/2;cy=438}l.e.classList.toggle("ph",!!ph);
+    if(ph&&l.id==="map"){s=Math.max(cov,Math.min((r.b-16)/450,(vw*.62)/316));fx=vw*.03+158*s;cx=798;fy=62+(r.b-16)/2;cy=438}l.e.classList.toggle("ph",!!ph);
     var x=Math.min(0,Math.max(vw-W*s,fx-cx*s)),y=Math.min(0,Math.max(vh-H*s,fy-cy*s));
     l.e.style.setProperty("--k",(1/s).toFixed(4));
     l.e.style.transform="translate("+x.toFixed(1)+"px,"+y.toFixed(1)+"px) scale("+s.toFixed(4)+")";l.a.style.transformOrigin=cx+"px "+cy+"px"}
